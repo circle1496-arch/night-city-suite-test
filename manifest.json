@@ -1,0 +1,14 @@
+{
+  "name": "NIGHT CITY SUITE",
+  "description": "Cyberpunk RED 中文跑团工具",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "icon": "/night-city-suite-test/icon.png",
+  "action": {
+    "title": "夜之城工具组",
+    "icon": "/night-city-suite-test/icon.png",
+    "popover": "/night-city-suite-test/",
+    "height": 520,
+    "width": 380
+  }
+}

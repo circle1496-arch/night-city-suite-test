@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NIGHT CITY SUITE</title>
+    <link rel="icon" href="/night-city-suite-test/icon.png" />
+    <script type="module" crossorigin src="/night-city-suite-test/assets/index-DvOQi90i.js"></script>
+    <link rel="stylesheet" crossorigin href="/night-city-suite-test/assets/index-BBMByVBh.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p>夜之城工具组</p>
+        <h1>NIGHT CITY SUITE</h1>
+      </header>
+      <section aria-labelledby="room-title">
+        <h2 id="room-title">房间与 Token 选区</h2>
+        <p id="connection" role="status">正在连接 Owlbear Rodeo…</p>
+        <p id="selection" aria-live="polite"></p>
+        <div id="token-panel"></div>
+        <details id="host-probe-details" class="probe-details" hidden>
+          <summary>宿主元数据验收探针（仅限独立测试房间）</summary>
+          <div id="host-probe-panel"></div>
+        </details>
+      </section>
+      <section aria-labelledby="characters-title">
+        <h2 id="characters-title">角色管理</h2>
+        <div id="character-panel"></div>
+      </section>
+      <section aria-labelledby="initiative-title">
+        <h2 id="initiative-title">先攻试掷</h2>
+        <p id="initiative-help">输入反应值后掷 1d10，结果仅在当前面板显示。</p>
+        <form id="initiative" aria-describedby="initiative-help">
+          <label for="ref">反应 REF</label>
+          <input id="ref" type="number" min="0" step="1" required />
+          <button type="submit">投掷先攻</button>
+        </form>
+        <output id="result" for="ref" role="status"></output>
+      </section>
+    </main>
+  </body>
+</html>
